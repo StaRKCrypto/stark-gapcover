@@ -1,0 +1,180 @@
+{
+  "network": "Robinhood Chain Testnet",
+  "chainId": 46630,
+  "rpcUrl": "https://rpc.testnet.chain.robinhood.com",
+  "explorerUrl": "https://explorer.testnet.chain.robinhood.com",
+  "recordedAt": "2026-12-28T14:56:00Z",
+  "actor": "0xBa055cec417C211D076bbE5A787c71Cdf1B32927",
+  "usdg": {
+    "address": "0x7E955252E15c84f5768B83c41a71F9eba181802F",
+    "note": "Paxos USDG on Robinhood Testnet, listed at docs.paxos.com/guides/stablecoin/usdg/testnet. GapCoverVault.asset() returns this address.",
+    "deployerBalanceBefore": "0",
+    "funding": "The official Robinhood testnet faucet (0x8762F93772c663c6a88Ba50900bd5381df2717Be) pays ETH plus TSLA, AMZN, PLTR, NFLX and AMD only. USDG minting needs SUPPLY_CONTROLLER_ROLE. The deployer swapped 0.0008 testnet ETH for 60.602117 Paxos testnet USDG through the WETH/USDG Uniswap v3 pool 0.01% (0xB0d3b82Ae204685f3cE01818CBA51C650f2640ed) using a testnet-only helper.",
+    "fundingSwapTx": "0x440dc102774bfca769075d655d7703dee481f048325cbd86ef1f8e334cb3ae9c",
+    "receivedUsdg": "60.602117",
+    "swapHelper": "0xB1cf304a6317C8299db3f2DC5DcD82EA8E34d9DB",
+    "swapHelperDeployTx": "0xe228147fec82bb6a43947167d72fa16b513e05c6df4ab39f1823159fedec9c28"
+  },
+  "demoMarket": {
+    "reason": "The TSLA, AMZN, NFLX and NVDA markets opened at deployment have weekly-length epochs whose settlement windows run to 2027-01-04, and a market cannot open a new epoch while its current one is active. A fresh NVDA-DEMO market (stockToken = address(0), same bytecode as the NVDA market) was deployed, registered with the same factory and vault, and given a short demo epoch.",
+    "feed": "0x47B0ad0D6009ac03C277187D6588099B93688482",
+    "market": "0x75fbB0F6E660D4c912b045FDfBE2262dBf8779A6",
+    "epochId": 1,
+    "schedule": {
+      "saleEnd": 1798469309,
+      "refStart": 1798469309,
+      "refEnd": 1798469729,
+      "settleAfter": 1798469729,
+      "settleDeadline": 1798473329
+    }
+  },
+  "lifecycle": [
+    {
+      "step": 1,
+      "action": "Deploy DemoPriceFeed for NVDA-DEMO (138.43 USD)",
+      "txHash": "0xf72b03037ef24e1dc328a2349611b45f5d1a732f2ac02d677158df2b3168feb6"
+    },
+    {
+      "step": 2,
+      "action": "Deploy GapCoverMarket NVDA-DEMO",
+      "txHash": "0x293f275766493dda796ade4b796524cdd493f70b330b0799aeb6cfe8a2185727"
+    },
+    {
+      "step": 3,
+      "action": "GapCoverFactory.registerMarket(NVDA-DEMO)",
+      "txHash": "0x05776c138855f554421ca28d023a75f2249d36b943ee9792079225282b6c9f8d"
+    },
+    {
+      "step": 4,
+      "action": "Open short demo WEEKEND epoch",
+      "txHash": "0x345181022c462769e6b7443a32670c852778dfc969ac1cdd13f73d0e6eb716fa"
+    },
+    {
+      "step": 5,
+      "action": "Approve GapCoverVault to spend 50 USDG",
+      "txHash": "0xee89678d9452fe9873f9fddfb9540e4c5156ba6184e2c3e2c9b127c33bdcfa83"
+    },
+    {
+      "step": 6,
+      "action": "LP deposit 50 USDG into GapCoverVault, 50,000,000,000,000 gcvUSDG minted",
+      "txHash": "0x0f1eb7f16aabb17c1b6f3255ce75f0874b5fe418efab0f7f8a6b0430a241c09c"
+    },
+    {
+      "step": 7,
+      "action": "buyCoverWithPermit: 10 USDG notional, tier 1 (2% deductible), premium 0.235 USDG, EIP-2612 permit consumed in the same tx (USDG Approval event, nonce 0 -> 1), policy NFT #1 minted",
+      "txHash": "0x065fd7e8091e87d9106a8a5adefdde8b0ff2b0ec2bc22dfd60eb8cf4949fe628"
+    },
+    {
+      "step": 8,
+      "action": "fixReference: reference price 138.43 USD",
+      "txHash": "0x9ea1ed52e8517f91472c683a9513264ddded7fdd2f8704075dc2c745570039b5"
+    },
+    {
+      "step": 9,
+      "action": "DemoPriceFeed.setPrice: simulated gap-down to 131.5085 USD (-5.00%)",
+      "txHash": "0x898ef11cc908ebcf868f5d85a3f73aa43b0415ac51de176ebf03a4ba4d411bc1"
+    },
+    {
+      "step": 10,
+      "action": "settle: gap 5.00%, tier 1 payout ratio 50%; premium split 0.01175 USDG fee to treasury, 0.22325 USDG net to vault",
+      "txHash": "0x03d7daaf1893e190daf987bf5be5279bf00fba922f9d2c879eb8bebf50e0f85c"
+    },
+    {
+      "step": 11,
+      "action": "claim(1): 5.000000 USDG paid from vault to policy holder",
+      "txHash": "0x3bcee82a9d4d64b9528f5110869d0c2df3386d1bcd9381137a6d2d994ac3eb51"
+    }
+  ],
+  "result": {
+    "referencePrice": "138.43",
+    "settlementPrice": "131.5085",
+    "downsideGap": "5.00%",
+    "tier": "1 (2% deductible, 8% cap)",
+    "notionalUsdg": "10",
+    "premiumUsdg": "0.235",
+    "payoutUsdg": "5.000000",
+    "policyClaimed": true,
+    "vaultTotalAssetsAfterUsdg": "45.223250",
+    "vaultReservedAfter": "0"
+  },
+  "verification": {
+    "checkedVia": "Blockscout API v2 addresses endpoint, is_verified",
+    "contracts": [
+      {
+        "name": "StockOracleAdapter",
+        "address": "0xB89b254135F59A3Eeb8C982Ec89F4F53976F5e5a",
+        "verified": true
+      },
+      {
+        "name": "GapCoverVault (gcvUSDG)",
+        "address": "0x3888f8d8975738080e2EFC0a1eBEBd15B743688E",
+        "verified": true
+      },
+      {
+        "name": "GapCoverFactory",
+        "address": "0x27aEEccC230deE142026707c2a1d44e56A128d43",
+        "verified": true
+      },
+      {
+        "name": "GapCoverMarket TSLA (WEEKEND)",
+        "address": "0x66E47600b3485010b0118001A890778f03AfBCC2",
+        "verified": true
+      },
+      {
+        "name": "GapCoverMarket AMZN (WEEKEND)",
+        "address": "0x6cd3ed5A90B2ac85ADf703E24e50060AD8D3a2e1",
+        "verified": true
+      },
+      {
+        "name": "GapCoverMarket NFLX (EARNINGS)",
+        "address": "0xB58aEEB1bbe6ef7E6105e0811bd385A4021CaBF3",
+        "verified": true
+      },
+      {
+        "name": "GapCoverMarket NVDA (EARNINGS)",
+        "address": "0x0930972D8BD70e29201331268366c7932b0F88EF",
+        "verified": true
+      },
+      {
+        "name": "GapCoverMarket NVDA-DEMO (lifecycle demo)",
+        "address": "0x75fbB0F6E660D4c912b045FDfBE2262dBf8779A6",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed USDG/USD",
+        "address": "0xf145e20B0aba180874bf2a0026582473d977F9e3",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed TSLA/USD",
+        "address": "0x2dEdb2C8f55f3C45485D86C9f19d39A2d1374f92",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed AMZN/USD",
+        "address": "0x299cDF12a97d7af976Ae76814bc5EAd7cA739Dba",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed NFLX/USD",
+        "address": "0xa6f86f0eADB0c61839cAfbE222738B556AB374d8",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed NVDA/USD",
+        "address": "0x6CA741DD3367A315B0eBDf550F4D89e1A0bDBbEF",
+        "verified": true
+      },
+      {
+        "name": "DemoPriceFeed NVDA-DEMO/USD",
+        "address": "0x47B0ad0D6009ac03C277187D6588099B93688482",
+        "verified": true
+      },
+      {
+        "name": "TestnetV3SwapHelper (USDG funding only)",
+        "address": "0xB1cf304a6317C8299db3f2DC5DcD82EA8E34d9DB",
+        "verified": true
+      }
+    ]
+  }
+}

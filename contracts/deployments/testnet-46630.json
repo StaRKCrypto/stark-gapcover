@@ -1,0 +1,242 @@
+{
+  "network": "Robinhood Chain Testnet",
+  "chainId": 46630,
+  "rpcUrl": "https://rpc.testnet.chain.robinhood.com",
+  "explorerUrl": "https://explorer.testnet.chain.robinhood.com",
+  "deployedAt": "2026-12-28T13:07:09.718Z",
+  "deployer": "0xBa055cec417C211D076bbE5A787c71Cdf1B32927",
+  "usdg": "0x7E955252E15c84f5768B83c41a71F9eba181802F",
+  "stockTokens": {
+    "TSLA": "0xC9f9c86933092BbbfFF3CCb4b105A4A94bf3Bd4E",
+    "AMZN": "0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02",
+    "NFLX": "0x3b8262A63d25f0477c4DDE23F83cfe22Cb768C93"
+  },
+  "contracts": {
+    "feeds": {
+      "USDG": {
+        "address": "0xf145e20B0aba180874bf2a0026582473d977F9e3",
+        "txHash": "0x534f34a037215a0e0a081f9d0911f04ed02506632d4177c2ec9e27dc18dd7447"
+      },
+      "TSLA": {
+        "address": "0x2dEdb2C8f55f3C45485D86C9f19d39A2d1374f92",
+        "txHash": "0x1e5d0f3560f287869cf0a4a2e39488fa82884bdb2e42e197db605134a04f6f3f"
+      },
+      "AMZN": {
+        "address": "0x299cDF12a97d7af976Ae76814bc5EAd7cA739Dba",
+        "txHash": "0x2a25d276edf6f3a93feac9d370a4c5e85060e97cb16b48bbb8218e02262d74ee"
+      },
+      "NFLX": {
+        "address": "0xa6f86f0eADB0c61839cAfbE222738B556AB374d8",
+        "txHash": "0xca7e8ba52c1a65bbabcc6128db4e124c3f202c75d959d293bf7673adacc05d99"
+      },
+      "NVDA": {
+        "address": "0x6CA741DD3367A315B0eBDf550F4D89e1A0bDBbEF",
+        "txHash": "0x27589069696e3ab6cd67076a48615d7688184f09084c7a50791b2d7d1569a213"
+      }
+    },
+    "oracleAdapter": {
+      "address": "0xB89b254135F59A3Eeb8C982Ec89F4F53976F5e5a",
+      "txHash": "0xf20f0d9df360ba4ffa79140bd97be506a40b8b6baf5c101eddf67a65f37d35dd"
+    },
+    "vault": {
+      "address": "0x3888f8d8975738080e2EFC0a1eBEBd15B743688E",
+      "txHash": "0x1742486d9fd73b3f76a8619ca7767a6f1d273de5b43d912d8dcfeaeee333ac0a"
+    },
+    "factory": {
+      "address": "0x27aEEccC230deE142026707c2a1d44e56A128d43",
+      "txHash": "0x2f05a2aac38acb561a6232f4b0fb4f3ad3de79bdc84b1913a57e3536e38067c2"
+    },
+    "markets": {
+      "TSLA": {
+        "address": "0x66E47600b3485010b0118001A890778f03AfBCC2",
+        "epochType": "WEEKEND",
+        "txHash": "0xd8ab0fbe31f60dc3504f7fe69a2f56e54c3c977bafd1f110cd4e29ec694f8a0e"
+      },
+      "AMZN": {
+        "address": "0x6cd3ed5A90B2ac85ADf703E24e50060AD8D3a2e1",
+        "epochType": "WEEKEND",
+        "txHash": "0x258f40f5d544498bd2bbc9f376024ed6f74e07e2afdfdeebc9074da3ae9d0f4c"
+      },
+      "NFLX": {
+        "address": "0xB58aEEB1bbe6ef7E6105e0811bd385A4021CaBF3",
+        "epochType": "EARNINGS",
+        "txHash": "0xdadfcd95332b7e1ff46f88d3ab1aa4b74ec5f336c8fceeeb5a5d8e2e53f4c4d5"
+      },
+      "NVDA": {
+        "address": "0x0930972D8BD70e29201331268366c7932b0F88EF",
+        "epochType": "EARNINGS",
+        "txHash": "0x520867618faa31b5b6a27496a42706a5ae45bbe2a64c4cffe5efb03a91745970"
+      }
+    }
+  },
+  "transactions": [
+    {
+      "index": 0,
+      "type": "CREATE",
+      "contractName": "DemoPriceFeed",
+      "contractAddress": "0xf145e20b0aba180874bf2a0026582473d977f9e3",
+      "function": null,
+      "txHash": "0x534f34a037215a0e0a081f9d0911f04ed02506632d4177c2ec9e27dc18dd7447"
+    },
+    {
+      "index": 1,
+      "type": "CREATE",
+      "contractName": "DemoPriceFeed",
+      "contractAddress": "0x2dedb2c8f55f3c45485d86c9f19d39a2d1374f92",
+      "function": null,
+      "txHash": "0x1e5d0f3560f287869cf0a4a2e39488fa82884bdb2e42e197db605134a04f6f3f"
+    },
+    {
+      "index": 2,
+      "type": "CREATE",
+      "contractName": "DemoPriceFeed",
+      "contractAddress": "0x299cdf12a97d7af976ae76814bc5ead7ca739dba",
+      "function": null,
+      "txHash": "0x2a25d276edf6f3a93feac9d370a4c5e85060e97cb16b48bbb8218e02262d74ee"
+    },
+    {
+      "index": 3,
+      "type": "CREATE",
+      "contractName": "DemoPriceFeed",
+      "contractAddress": "0xa6f86f0eadb0c61839cafbe222738b556ab374d8",
+      "function": null,
+      "txHash": "0xca7e8ba52c1a65bbabcc6128db4e124c3f202c75d959d293bf7673adacc05d99"
+    },
+    {
+      "index": 4,
+      "type": "CREATE",
+      "contractName": "DemoPriceFeed",
+      "contractAddress": "0x6ca741dd3367a315b0ebdf550f4d89e1a0bdbbef",
+      "function": null,
+      "txHash": "0x27589069696e3ab6cd67076a48615d7688184f09084c7a50791b2d7d1569a213"
+    },
+    {
+      "index": 5,
+      "type": "CREATE",
+      "contractName": "StockOracleAdapter",
+      "contractAddress": "0xb89b254135f59a3eeb8c982ec89f4f53976f5e5a",
+      "function": null,
+      "txHash": "0xf20f0d9df360ba4ffa79140bd97be506a40b8b6baf5c101eddf67a65f37d35dd"
+    },
+    {
+      "index": 6,
+      "type": "CREATE",
+      "contractName": "GapCoverVault",
+      "contractAddress": "0x3888f8d8975738080e2efc0a1ebebd15b743688e",
+      "function": null,
+      "txHash": "0x1742486d9fd73b3f76a8619ca7767a6f1d273de5b43d912d8dcfeaeee333ac0a"
+    },
+    {
+      "index": 7,
+      "type": "CREATE",
+      "contractName": "GapCoverFactory",
+      "contractAddress": "0x27aeeccc230dee142026707c2a1d44e56a128d43",
+      "function": null,
+      "txHash": "0x2f05a2aac38acb561a6232f4b0fb4f3ad3de79bdc84b1913a57e3536e38067c2"
+    },
+    {
+      "index": 8,
+      "type": "CALL",
+      "contractName": "GapCoverVault",
+      "contractAddress": "0x3888f8d8975738080e2efc0a1ebebd15b743688e",
+      "function": "setFactory(address)",
+      "txHash": "0x3367a724e5707b177367fe9cafbe38947141e6f9319a7aef365392eb632ccc7f"
+    },
+    {
+      "index": 9,
+      "type": "CREATE",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x66e47600b3485010b0118001a890778f03afbcc2",
+      "function": null,
+      "txHash": "0xd8ab0fbe31f60dc3504f7fe69a2f56e54c3c977bafd1f110cd4e29ec694f8a0e"
+    },
+    {
+      "index": 10,
+      "type": "CALL",
+      "contractName": "GapCoverFactory",
+      "contractAddress": "0x27aeeccc230dee142026707c2a1d44e56a128d43",
+      "function": "registerMarket(address)",
+      "txHash": "0x525e73ee88ee48d77a8b34c9f1e0f4d2e5670d21e1c7c2eeeff1e0946de02fe9"
+    },
+    {
+      "index": 11,
+      "type": "CREATE",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x6cd3ed5a90b2ac85adf703e24e50060ad8d3a2e1",
+      "function": null,
+      "txHash": "0x258f40f5d544498bd2bbc9f376024ed6f74e07e2afdfdeebc9074da3ae9d0f4c"
+    },
+    {
+      "index": 12,
+      "type": "CALL",
+      "contractName": "GapCoverFactory",
+      "contractAddress": "0x27aeeccc230dee142026707c2a1d44e56a128d43",
+      "function": "registerMarket(address)",
+      "txHash": "0xc9c9edfc13dc940e29f9c1ed16192c10ae9140d728298252ecfd92aa4a90184b"
+    },
+    {
+      "index": 13,
+      "type": "CREATE",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0xb58aeeb1bbe6ef7e6105e0811bd385a4021cabf3",
+      "function": null,
+      "txHash": "0xdadfcd95332b7e1ff46f88d3ab1aa4b74ec5f336c8fceeeb5a5d8e2e53f4c4d5"
+    },
+    {
+      "index": 14,
+      "type": "CALL",
+      "contractName": "GapCoverFactory",
+      "contractAddress": "0x27aeeccc230dee142026707c2a1d44e56a128d43",
+      "function": "registerMarket(address)",
+      "txHash": "0x8ae19b3aa3d751b77975f76b5ef94e9e2133bf6c83f753d171a60de60cbbab64"
+    },
+    {
+      "index": 15,
+      "type": "CREATE",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x0930972d8bd70e29201331268366c7932b0f88ef",
+      "function": null,
+      "txHash": "0x520867618faa31b5b6a27496a42706a5ae45bbe2a64c4cffe5efb03a91745970"
+    },
+    {
+      "index": 16,
+      "type": "CALL",
+      "contractName": "GapCoverFactory",
+      "contractAddress": "0x27aeeccc230dee142026707c2a1d44e56a128d43",
+      "function": "registerMarket(address)",
+      "txHash": "0x0f4baa99f0e5a16769c697ffba0a8e0df393c2b7fa42e33e16742b3f5109e683"
+    },
+    {
+      "index": 17,
+      "type": "CALL",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x66e47600b3485010b0118001a890778f03afbcc2",
+      "function": "openEpoch(uint64,uint64,uint64,uint64,uint64)",
+      "txHash": "0x1c79f9e1557964891dd41620eaecd68c3713ded4dc3c5ff936c2b7ecfb703fb7"
+    },
+    {
+      "index": 18,
+      "type": "CALL",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x6cd3ed5a90b2ac85adf703e24e50060ad8d3a2e1",
+      "function": "openEpoch(uint64,uint64,uint64,uint64,uint64)",
+      "txHash": "0x1a7390f5da229e1c391a79eb36b37ea9066d0c2e93ef0ebd210aed45cd252310"
+    },
+    {
+      "index": 19,
+      "type": "CALL",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0xb58aeeb1bbe6ef7e6105e0811bd385a4021cabf3",
+      "function": "openCustomEpoch(uint8,uint64,uint64,uint64,uint64,uint64,uint16[],uint16[],uint16,uint16,uint16,uint16)",
+      "txHash": "0x0964365ad9837d6d6e714883ef894ae542a8c893bcfbaf58bc680804a05b5ae6"
+    },
+    {
+      "index": 20,
+      "type": "CALL",
+      "contractName": "GapCoverMarket",
+      "contractAddress": "0x0930972d8bd70e29201331268366c7932b0f88ef",
+      "function": "openCustomEpoch(uint8,uint64,uint64,uint64,uint64,uint64,uint16[],uint16[],uint16,uint16,uint16,uint16)",
+      "txHash": "0x45d05e448528e6afa9c6206bbb26a2e1b80f63ac3b83b0cf2d103ca707f6c1f5"
+    }
+  ]
+}

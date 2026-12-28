@@ -1,0 +1,26 @@
+# dependencies and build output
+node_modules/
+dist/
+out/
+cache/
+.wrangler/
+*.tsbuildinfo
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+keystore/
+
+# local tooling and scratch
+.wcache/
+broadcast/**/dry-run/
+*.log
+
+# scratch screenshots and QA scripts
+*.png
+qa-*.mjs
+
+# OS
+.DS_Store
