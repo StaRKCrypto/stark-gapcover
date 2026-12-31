@@ -6,6 +6,10 @@ Parametric downside gap cover for Robinhood Stock Tokens, priced and paid entire
 
 Built for the Arbitrum Open House São Paulo Online Buildathon, Robinhood Chain + Paxos USDG track.
 
+<p align="center">
+  <a href="https://gapcover.stark-bot.com"><img src="assets/app.png" alt="StaRK GapCover app on Robinhood Chain testnet" width="900"></a>
+</p>
+
 ## Problem
 
 Robinhood Stock Tokens trade 24/5, but the underlying stocks do not. A holder who is long over a weekend, a market holiday, or an earnings release cannot exit while the price moves, and the loss shows up as a gap at the next open. There is no on-chain instrument on Robinhood Chain that pays out on that specific event.
@@ -150,3 +154,12 @@ SPEC.md      Product and protocol specification
 ## Disclaimer
 
 Robinhood Stock Tokens are not offered to US persons. StaRK GapCover is not affiliated with Robinhood, Paxos or Arbitrum.
+
+## Contributing
+
+Issues and pull requests are welcome, especially around tests and docs. Starter tasks:
+
+- Add NatSpec comments to the external functions of GapCoverMarket and GapCoverVault.
+- Add a forge coverage summary to this README and a CI workflow that runs forge test.
+
+Open an issue before starting on anything that changes contract behaviour.
