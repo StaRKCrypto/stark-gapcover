@@ -159,7 +159,7 @@ Robinhood Stock Tokens are not offered to US persons. StaRK GapCover is not affi
 
 Issues and pull requests are welcome, especially around tests and docs. Starter tasks:
 
-- Add NatSpec comments to the external functions of GapCoverMarket and GapCoverVault.
-- Add a forge coverage summary to this README and a CI workflow that runs forge test.
+- [#2 Add NatSpec documentation to GapCoverMarket and GapCoverVault](https://github.com/StaRKCrypto/stark-gapcover/issues/2)
+- [#3 Add a GitHub Actions workflow that runs forge build and forge test](https://github.com/StaRKCrypto/stark-gapcover/issues/3)
 
 Open an issue before starting on anything that changes contract behaviour.
