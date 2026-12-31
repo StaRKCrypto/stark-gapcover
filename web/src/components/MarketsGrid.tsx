@@ -42,7 +42,7 @@ export const MarketsGrid: React.FC<MarketsGridProps> = ({ stocks, onOpenStudio }
           <div>
             <div className="inline-flex items-center gap-2 text-[11px] font-mono-num uppercase tracking-[0.16em] text-[#00D9F5]/90 mb-2">
               <Layers className="w-3.5 h-3.5" />
-              ROBINHOOD STOCK TOKEN MARKETS · RH MAINNET 4663
+              ROBINHOOD STOCK TOKEN MARKETS · ROBINHOOD CHAIN TESTNET 46630
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-[-0.03em]">
               Live Gap Cover Markets

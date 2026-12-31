@@ -397,7 +397,7 @@ export const GapShockwaveHero: React.FC<Props> = ({
               <div className="inline-flex items-center gap-2 mb-5">
                 <Radio className="w-3.5 h-3.5 text-[#00F5A0] animate-pulse" />
                 <span className="text-[11px] font-mono-num font-medium tracking-[0.14em] text-[#00F5A0]/90 uppercase">
-                  LIVE · RH MAINNET 4663 · PAXOS USDG
+                  LIVE · ROBINHOOD CHAIN TESTNET 46630 · PAXOS USDG
                 </span>
               </div>
 
